@@ -1,0 +1,50 @@
+{
+    "summary": {
+        "total_passwords": 44,
+        "weak_passwords": 10,
+        "weak_passwords_percent": 22.7,
+        "average_length": 10.0
+    },
+    "top_masks": [
+        {
+            "rank": 1,
+            "name": "All-Lowercase",
+            "mask": "L",
+            "count": 10,
+            "percent": 22.7,
+            "example": "password"
+        },
+        {
+            "rank": 2,
+            "name": "Complex (Upper-Lower-Digit-Special)",
+            "mask": "ULds",
+            "count": 7,
+            "percent": 15.9,
+            "example": "Password1!"
+        },
+        {
+            "rank": 3,
+            "name": "All-Digits",
+            "mask": "d",
+            "count": 3,
+            "percent": 6.8,
+            "example": "123456"
+        },
+        {
+            "rank": 4,
+            "name": "Lowercase-Digit",
+            "mask": "Ld",
+            "count": 2,
+            "percent": 4.5,
+            "example": "abc123"
+        },
+        {
+            "rank": 5,
+            "name": "Mixed-Pattern",
+            "mask": "Uds",
+            "count": 2,
+            "percent": 4.5,
+            "example": "A1!"
+        }
+    ]
+}

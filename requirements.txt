@@ -1,0 +1,9 @@
+ruff
+fastapi
+pydantic
+requests
+pytest
+numpy
+pandas
+scipy
+beautifulsoup4
